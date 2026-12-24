@@ -58,6 +58,10 @@ Note: API estimates are not direct CPCB sensor measurements. US AQI is different
 - Identified high PM2.5 readings in the supplied dataset.
 - Developed interactive charts and maps.
 - Integrated an external air quality API.
+## 📸 Project Visualizations
+
+The project includes interactive charts, pollution comparisons,
+and geographical air quality visualizations.
 
 ## 🚀 Future Improvements
 - Machine learning-based pollution forecasting.
